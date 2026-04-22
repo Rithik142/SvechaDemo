@@ -1,0 +1,324 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Collections — Svecha</title>
+  <link rel="stylesheet" href="styles.css">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🪔</text></svg>">
+</head>
+<body>
+
+  <!-- Custom Cursor -->
+  <div class="cursor-dot"></div>
+  <div class="cursor-ring"></div>
+
+  <!-- Page Transition -->
+  <div class="page-transition">
+    <div class="panel"></div><div class="panel"></div><div class="panel"></div><div class="panel"></div>
+  </div>
+
+  <!-- Navigation -->
+  <nav class="nav">
+    <a href="index.html" class="nav-logo">Svecha</a>
+    <div class="nav-links">
+      <a href="index.html" class="nav-link">Home</a>
+      <a href="collections.html" class="nav-link active">Collections</a>
+      <a href="gallery.html" class="nav-link">Lookbook</a>
+      <a href="about.html" class="nav-link">Our Story</a>
+      <a href="contact.html" class="nav-link">Contact</a>
+    </div>
+    <div class="nav-toggle"><span></span><span></span><span></span></div>
+  </nav>
+
+  <!-- Page Header -->
+  <header class="page-header">
+    <div class="page-header-bg"></div>
+    <div class="hero-pattern"></div>
+    <div class="page-header-content">
+      <p class="page-header-subtitle">Handpicked &amp; Handwoven</p>
+      <h1 class="page-header-title">Our Collections</h1>
+      <p class="breadcrumb"><a href="index.html">Home</a> &nbsp;/&nbsp; Collections</p>
+    </div>
+  </header>
+
+  <!-- Filter + Products -->
+  <section class="section">
+    <div class="text-center reveal">
+      <p class="section-label">Browse By Category</p>
+      <p class="section-description center">
+        From sacred temple silks to contemporary designer pieces, find the saree that speaks to your soul.
+      </p>
+    </div>
+
+    <div class="filter-bar reveal">
+      <button class="filter-btn active" data-filter="all">All Sarees</button>
+      <button class="filter-btn" data-filter="kanjivaram">Kanjivaram</button>
+      <button class="filter-btn" data-filter="banarasi">Banarasi</button>
+      <button class="filter-btn" data-filter="designer">Designer</button>
+      <button class="filter-btn" data-filter="silk">Silk &amp; Tussar</button>
+      <button class="filter-btn" data-filter="cotton">Cotton &amp; Linen</button>
+    </div>
+
+    <div class="products-grid stagger-children">
+
+      <!-- Product 1 -->
+      <div class="product-card" data-category="kanjivaram">
+        <div class="product-card-image">
+          <div class="product-card-image-bg img-placeholder placeholder-1"></div>
+          <span class="product-card-badge">Bestseller</span>
+          <div class="product-card-actions">
+            <button class="product-card-action" title="Quick View">&#9673;</button>
+            <button class="product-card-action" title="Wishlist">&#9825;</button>
+          </div>
+        </div>
+        <div class="product-card-info">
+          <p class="product-card-category">Kanjivaram</p>
+          <h4 class="product-card-name">Temple Border Silk in Deep Maroon</h4>
+          <p class="product-card-price">&#8377;24,500</p>
+        </div>
+      </div>
+
+      <!-- Product 2 -->
+      <div class="product-card" data-category="banarasi">
+        <div class="product-card-image">
+          <div class="product-card-image-bg img-placeholder placeholder-4"></div>
+          <div class="product-card-actions">
+            <button class="product-card-action" title="Quick View">&#9673;</button>
+            <button class="product-card-action" title="Wishlist">&#9825;</button>
+          </div>
+        </div>
+        <div class="product-card-info">
+          <p class="product-card-category">Banarasi</p>
+          <h4 class="product-card-name">Gold Zari Brocade in Royal Navy</h4>
+          <p class="product-card-price">&#8377;32,000</p>
+        </div>
+      </div>
+
+      <!-- Product 3 -->
+      <div class="product-card" data-category="designer">
+        <div class="product-card-image">
+          <div class="product-card-image-bg img-placeholder placeholder-6"></div>
+          <span class="product-card-badge">New</span>
+          <div class="product-card-actions">
+            <button class="product-card-action" title="Quick View">&#9673;</button>
+            <button class="product-card-action" title="Wishlist">&#9825;</button>
+          </div>
+        </div>
+        <div class="product-card-info">
+          <p class="product-card-category">Designer</p>
+          <h4 class="product-card-name">Organza Floral in Blush Pink</h4>
+          <p class="product-card-price">&#8377;18,900</p>
+        </div>
+      </div>
+
+      <!-- Product 4 -->
+      <div class="product-card" data-category="silk">
+        <div class="product-card-image">
+          <div class="product-card-image-bg img-placeholder placeholder-7"></div>
+          <div class="product-card-actions">
+            <button class="product-card-action" title="Quick View">&#9673;</button>
+            <button class="product-card-action" title="Wishlist">&#9825;</button>
+          </div>
+        </div>
+        <div class="product-card-info">
+          <p class="product-card-category">Tussar Silk</p>
+          <h4 class="product-card-name">Handpainted Madhubani on Tussar</h4>
+          <p class="product-card-price">&#8377;15,200</p>
+        </div>
+      </div>
+
+      <!-- Product 5 -->
+      <div class="product-card" data-category="kanjivaram">
+        <div class="product-card-image">
+          <div class="product-card-image-bg img-placeholder placeholder-2"></div>
+          <div class="product-card-actions">
+            <button class="product-card-action" title="Quick View">&#9673;</button>
+            <button class="product-card-action" title="Wishlist">&#9825;</button>
+          </div>
+        </div>
+        <div class="product-card-info">
+          <p class="product-card-category">Kanjivaram</p>
+          <h4 class="product-card-name">Peacock Motif in Emerald Green</h4>
+          <p class="product-card-price">&#8377;28,000</p>
+        </div>
+      </div>
+
+      <!-- Product 6 -->
+      <div class="product-card" data-category="banarasi">
+        <div class="product-card-image">
+          <div class="product-card-image-bg img-placeholder placeholder-5"></div>
+          <span class="product-card-badge">Limited</span>
+          <div class="product-card-actions">
+            <button class="product-card-action" title="Quick View">&#9673;</button>
+            <button class="product-card-action" title="Wishlist">&#9825;</button>
+          </div>
+        </div>
+        <div class="product-card-info">
+          <p class="product-card-category">Banarasi</p>
+          <h4 class="product-card-name">Mughal Jaal in Ivory &amp; Gold</h4>
+          <p class="product-card-price">&#8377;45,000</p>
+        </div>
+      </div>
+
+      <!-- Product 7 -->
+      <div class="product-card" data-category="cotton">
+        <div class="product-card-image">
+          <div class="product-card-image-bg img-placeholder placeholder-3"></div>
+          <div class="product-card-actions">
+            <button class="product-card-action" title="Quick View">&#9673;</button>
+            <button class="product-card-action" title="Wishlist">&#9825;</button>
+          </div>
+        </div>
+        <div class="product-card-info">
+          <p class="product-card-category">Handloom Cotton</p>
+          <h4 class="product-card-name">Jamdani Weave in Soft Mint</h4>
+          <p class="product-card-price">&#8377;8,500</p>
+        </div>
+      </div>
+
+      <!-- Product 8 -->
+      <div class="product-card" data-category="designer">
+        <div class="product-card-image">
+          <div class="product-card-image-bg img-placeholder placeholder-8"></div>
+          <span class="product-card-badge">New</span>
+          <div class="product-card-actions">
+            <button class="product-card-action" title="Quick View">&#9673;</button>
+            <button class="product-card-action" title="Wishlist">&#9825;</button>
+          </div>
+        </div>
+        <div class="product-card-info">
+          <p class="product-card-category">Designer</p>
+          <h4 class="product-card-name">Hand-Embroidered Chiffon in Midnight</h4>
+          <p class="product-card-price">&#8377;22,000</p>
+        </div>
+      </div>
+
+      <!-- Product 9 -->
+      <div class="product-card" data-category="silk">
+        <div class="product-card-image">
+          <div class="product-card-image-bg img-placeholder placeholder-1"></div>
+          <div class="product-card-actions">
+            <button class="product-card-action" title="Quick View">&#9673;</button>
+            <button class="product-card-action" title="Wishlist">&#9825;</button>
+          </div>
+        </div>
+        <div class="product-card-info">
+          <p class="product-card-category">Pure Silk</p>
+          <h4 class="product-card-name">Chanderi Silk with Silver Zari</h4>
+          <p class="product-card-price">&#8377;12,800</p>
+        </div>
+      </div>
+
+      <!-- Product 10 -->
+      <div class="product-card" data-category="cotton">
+        <div class="product-card-image">
+          <div class="product-card-image-bg img-placeholder placeholder-4"></div>
+          <div class="product-card-actions">
+            <button class="product-card-action" title="Quick View">&#9673;</button>
+            <button class="product-card-action" title="Wishlist">&#9825;</button>
+          </div>
+        </div>
+        <div class="product-card-info">
+          <p class="product-card-category">Linen</p>
+          <h4 class="product-card-name">Block-Printed Linen in Indigo</h4>
+          <p class="product-card-price">&#8377;6,900</p>
+        </div>
+      </div>
+
+      <!-- Product 11 -->
+      <div class="product-card" data-category="kanjivaram">
+        <div class="product-card-image">
+          <div class="product-card-image-bg img-placeholder placeholder-6"></div>
+          <span class="product-card-badge">Bridal</span>
+          <div class="product-card-actions">
+            <button class="product-card-action" title="Quick View">&#9673;</button>
+            <button class="product-card-action" title="Wishlist">&#9825;</button>
+          </div>
+        </div>
+        <div class="product-card-info">
+          <p class="product-card-category">Kanjivaram</p>
+          <h4 class="product-card-name">Bridal Red with Heavy Gold Border</h4>
+          <p class="product-card-price">&#8377;55,000</p>
+        </div>
+      </div>
+
+      <!-- Product 12 -->
+      <div class="product-card" data-category="banarasi">
+        <div class="product-card-image">
+          <div class="product-card-image-bg img-placeholder placeholder-8"></div>
+          <div class="product-card-actions">
+            <button class="product-card-action" title="Quick View">&#9673;</button>
+            <button class="product-card-action" title="Wishlist">&#9825;</button>
+          </div>
+        </div>
+        <div class="product-card-info">
+          <p class="product-card-category">Banarasi</p>
+          <h4 class="product-card-name">Tanchoi Weave in Plum Purple</h4>
+          <p class="product-card-price">&#8377;36,500</p>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section class="cta-section">
+    <div class="reveal">
+      <h2 class="cta-title">Can't Find What You're Looking For?</h2>
+      <p class="cta-text">
+        We offer bespoke saree consultations. Tell us your vision and we'll
+        work with our weavers to create something uniquely yours.
+      </p>
+      <a href="contact.html" class="btn btn-outline" style="position: relative;">Book a Consultation</a>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="footer-grid">
+      <div>
+        <div class="footer-brand-name">Svecha</div>
+        <p class="footer-brand-text">
+          A flame of tradition — illuminating the beauty of Indian handloom,
+          one saree at a time. Handcrafted by Sakhi.
+        </p>
+        <div class="footer-social">
+          <a href="https://www.instagram.com/svecha_by_sakhi/" target="_blank" class="footer-social-link" title="Instagram">&#9741;</a>
+          <a href="#" class="footer-social-link" title="Facebook">f</a>
+          <a href="#" class="footer-social-link" title="Pinterest">P</a>
+          <a href="#" class="footer-social-link" title="WhatsApp">W</a>
+        </div>
+      </div>
+      <div>
+        <h4 class="footer-heading">Quick Links</h4>
+        <a href="collections.html" class="footer-link">Collections</a>
+        <a href="gallery.html" class="footer-link">Lookbook</a>
+        <a href="about.html" class="footer-link">Our Story</a>
+        <a href="contact.html" class="footer-link">Contact</a>
+      </div>
+      <div>
+        <h4 class="footer-heading">Collections</h4>
+        <a href="collections.html" class="footer-link">Kanjivaram</a>
+        <a href="collections.html" class="footer-link">Banarasi</a>
+        <a href="collections.html" class="footer-link">Designer Edit</a>
+        <a href="collections.html" class="footer-link">New Arrivals</a>
+      </div>
+      <div>
+        <h4 class="footer-heading">Get in Touch</h4>
+        <a href="contact.html" class="footer-link">Book a Consultation</a>
+        <a href="mailto:hello@svecha.in" class="footer-link">hello@svecha.in</a>
+        <a href="tel:+919876543210" class="footer-link">+91 98765 43210</a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p class="footer-copy">&copy; 2026 Svecha by Sakhi. All rights reserved.</p>
+      <div class="footer-payments">
+        <span>Visa</span> &middot; <span>Mastercard</span> &middot; <span>UPI</span> &middot; <span>Net Banking</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
